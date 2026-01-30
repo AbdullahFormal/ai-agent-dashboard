@@ -1,0 +1,7 @@
+# Python dependencies
+streamlit>=1.30.0
+pyyaml>=6.0
+pytest>=7.4.0
+
+# Optional dependencies for API mode
+# openai>=1.0.0  # Uncomment if using API mode with OpenAI

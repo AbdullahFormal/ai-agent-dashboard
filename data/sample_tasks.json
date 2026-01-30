@@ -1,0 +1,19 @@
+{
+  "sample_tasks": [
+    {
+      "id": 1,
+      "task": "Summarize the following text and extract key entities",
+      "description": "Basic text processing pipeline"
+    },
+    {
+      "id": 2,
+      "task": "Classify sentiment and extract main topics",
+      "description": "Multi-step NLP task"
+    },
+    {
+      "id": 3,
+      "task": "Invalid task with no actions",
+      "description": "Should fail fast during planning"
+    }
+  ]
+}

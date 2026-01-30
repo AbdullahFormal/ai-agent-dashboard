@@ -1,0 +1,31 @@
+# Agent Configuration
+# All tunables for agent behavior - never hardcode these values
+
+# Execution Limits
+max_steps: 10
+step_timeout_seconds: 30
+max_retries: 2
+max_tokens: 2000
+
+# LLM Configuration
+llm_mode: "stub"  # Options: "stub" (default, no API), "api" (requires provider)
+llm_provider: "openai"  # Used only when llm_mode is "api"
+llm_temperature: 0.0  # Deterministic by default
+
+# Logging
+log_level: "INFO"  # Options: DEBUG, INFO, WARNING, ERROR
+log_file: "logs/agent_execution.json"
+enable_live_logging: true
+
+# Safety Boundaries
+enable_timeout_enforcement: true
+enable_step_limit_enforcement: true
+abort_on_tool_failure: false  # Continue execution even if a tool fails
+
+# File System
+allowed_write_dirs:
+  - "data"
+  - "logs"
+
+# Dashboard
+dashboard_port: 8501
